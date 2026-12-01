@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Beer Bouwens</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #101010;
+            color: white;
+            line-height: 1.6;
+        }
+
+        nav {
+            background: #181818;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav h2 {
+            margin-bottom: 10px;
+            color: #4da6ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #4da6ff;
+        }
+
+        header {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #101010, #172b45);
+        }
+
+        header h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        header span {
+            color: #4da6ff;
+        }
+
+        header p {
+            color: #cccccc;
+            font-size: 18px;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        section h2 {
+            color: #4da6ff;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        section p {
+            color: #cccccc;
+            margin-bottom: 15px;
+        }
+
+        .card {
+            background: #1c1c1c;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #333;
+        }
+
+        .card h3 {
+            color: #4da6ff;
+            margin-bottom: 10px;
+        }
+
+        .foto {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        footer {
+            background: #181818;
+            text-align: center;
+            padding: 25px;
+            color: #888;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Menu -->
+    <nav>
+        <h2>Beer Bouwens</h2>
+        <a href="#over">Over mij</a>
+        <a href="#opleiding">Opleiding</a>
+        <a href="#werk">Werk</a>
+        <a href="#hobby">Hobby's</a>
+        <a href="#projecten">AI projecten</a>
+        <a href="#toekomst">Toekomst</a>
+    </nav>
+
+    <!-- Beginpagina -->
+    <header>
+        <h1>Hoi, ik ben <span>Beer Bouwens</span></h1>
+        <p>Welkom op mijn persoonlijke portfolio!</p>
+        <p>Hier vertel ik wat over mezelf en wat ik graag wil leren.</p>
+    </header>
+
+    <!-- Over mij -->
+    <section id="over">
+        <h2>Over mij</h2>
+
+        <div class="card">
+            <p>
+                Hoi! Ik ben Beer Bouwens en ik ben 17 jaar.
+                Ik vind computers, gamen en technologie interessant.
+                Ik ben graag bezig met nieuwe dingen en vind het leuk
+                om te ontdekken wat er allemaal mogelijk is met AI.
+            </p>
+        </div>
+    </section>
+
+    <!-- Opleiding -->
+    <section id="opleiding">
+        <h2>Mijn opleiding</h2>
+
+        <div class="card">
+            <p>
+                Ik heb een opleiding tot elektricien gevolgd,
+                maar deze niet afgemaakt.
+                Nu wil ik graag een andere richting proberen.
+                Software Development lijkt mij interessant,
+                omdat ik graag meer wil leren over computers
+                en programmeren.
+            </p>
+        </div>
+    </section>
+
+    <!-- Werkervaring -->
+    <section id="werk">
+        <h2>Mijn werkervaring</h2>
+
+        <div class="card">
+            <h3>Bloemenveiling Aalsmeer</h3>
+            <p>
+                Op dit moment werk ik bij mijn vader op de
+                bloemenveiling in Aalsmeer. Hier help ik mee
+                met het dagelijkse werk.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Bezorger</h3>
+            <p>
+                Ik heb ook lange tijd als bezorger gewerkt.
+                Hierdoor heb ik al wat werkervaring opgedaan.
+            </p>
+        </div>
+    </section>
+
+    <!-- Hobby's -->
+    <section id="hobby">
+        <h2>Mijn hobby's</h2>
+
+        <div class="card">
+            <h3>Gamen 🎮</h3>
+            <p>
+                In mijn vrije tijd game ik graag.
+                Ik vind het leuk om verschillende games te spelen.
+                Dit is een van mijn favoriete dingen om te doen
+                als ik vrij ben.
+            </p>
+            <img class="foto"
+                 src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=800"
+                 alt="Gaming setup">
+        </div>
+    </section>
+
+    <!-- AI projecten -->
+    <section id="projecten">
+        <h2>Mijn IT-projecten</h2>
+
+        <div class="card">
+            <h3>AI-projecten</h3>
+            <p>
+                Ik ben momenteel bezig met meerdere AI-projecten.
+                Ik vind het leuk om hiermee te experimenteren
+                en te kijken wat ik allemaal kan maken.
+                Ik ben nog aan het leren, maar wil hier graag
+                steeds beter in worden.
+            </p>
+            <img class="foto"
+                 src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800"
+                 alt="Kunstmatige intelligentie">
+        </div>
+    </section>
+
+    <!-- Wat wil ik leren -->
+    <section>
+        <h2>Wat wil ik leren?</h2>
+
+        <div class="card">
+            <p>
+                Tijdens deze opleiding wil ik vooral leren
+                hoe ik zelf kan programmeren.
+                Ook wil ik leren hoe ik websites en apps kan maken.
+            </p>
+
+            <p>
+                Daarnaast wil ik meer leren over AI en hoe ik
+                dit kan gebruiken voor mijn eigen projecten.
+            </p>
+        </div>
+    </section>
+
+    <!-- Toekomst -->
+    <section id="toekomst">
+        <h2>Mijn toekomst en ambities</h2>
+
+        <div class="card">
+            <p>
+                Later wil ik graag iets doen met computers,
+                programmeren en AI.
+            </p>
+
+            <p>
+                Ik wil uiteindelijk mijn eigen projecten
+                kunnen maken en misschien ooit een eigen
+                bedrijf beginnen.
+            </p>
+
+            <p>
+                Mijn doel is om succesvol te worden,
+                veel geld te verdienen en later financieel
+                onafhankelijk te zijn.
+            </p>
+
+            <p>
+                Ik weet nog niet precies hoe mijn toekomst
+                eruit gaat zien, maar ik ben benieuwd
+                waar ik terecht ga komen!
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Portfolio gemaakt door Beer Bouwens | 2026</p>
+    </footer>
+
+</body>
+</html>
